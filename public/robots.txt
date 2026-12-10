@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Sitemap joyi
+Sitemap: https://azbur.uz/sitemap.xml
+
+# Crawl delay (serverga zo'riqmasligi uchun)
+Crawl-delay: 1
+
+# Yandex uchun alohida
+User-agent: Yandex
+Allow: /
+Crawl-delay: 2
+Sitemap: https://azbur.uz/sitemap.xml

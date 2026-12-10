@@ -67,7 +67,7 @@ export const Footer: React.FC<FooterProps> = ({ t }) => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-12 md:mb-16"
         >
           
           {/* Column 1: Brand Info */}
@@ -165,7 +165,7 @@ export const Footer: React.FC<FooterProps> = ({ t }) => {
              <h4 className="font-display font-bold text-lg uppercase tracking-wider mb-6 border-l-2 border-azbur-red pl-3">
               {t.footer.location_title}
             </h4>
-            <div className="w-full h-56 rounded-lg overflow-hidden bg-white/5 relative group border border-white/10 hover:border-azbur-red/50 transition-colors">
+            <div className="w-full h-40 md:h-56 rounded-lg overflow-hidden bg-white/5 relative group border border-white/10 hover:border-azbur-red/50 transition-colors">
                <iframe 
                  src="https://maps.google.com/maps?q=Hazorasp,Xorazm&t=&z=13&ie=UTF8&iwloc=&output=embed" 
                  width="100%" 
