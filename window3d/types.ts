@@ -1,5 +1,3 @@
-import * as THREE from 'three';
-
 export type ProfileColor = 'silver' | 'white' | 'anthracite' | 'wood';
 export type Language = 'uz' | 'ru' | 'en';
 

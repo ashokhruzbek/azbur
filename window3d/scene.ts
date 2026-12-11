@@ -116,14 +116,20 @@ export function createScene(): SceneAPI {
       const isMobile = window.innerWidth < 768;
       const pixelRatio = Math.min(window.devicePixelRatio, isMobile ? 1.5 : 2);
 
+      const w = el.clientWidth || 800;
+      const h = el.clientHeight || 480;
+
       renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
       renderer.setPixelRatio(pixelRatio);
-      renderer.setSize(el.clientWidth, el.clientHeight);
+      renderer.setSize(w, h);
       renderer.shadowMap.enabled = true;
       renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.1;
       renderer.outputColorSpace = THREE.SRGBColorSpace;
+      renderer.domElement.style.width = '100%';
+      renderer.domElement.style.height = '100%';
+      renderer.domElement.style.display = 'block';
       el.appendChild(renderer.domElement);
 
       // Environment
@@ -132,7 +138,7 @@ export function createScene(): SceneAPI {
       scene.environment = envTex;
       pmrem.dispose();
 
-      camera = new THREE.PerspectiveCamera(45, el.clientWidth / el.clientHeight, 0.01, 50);
+      camera = new THREE.PerspectiveCamera(45, w / h, 0.01, 50);
       camera.position.set(1.2, 0.6, 2.0);
       camera.lookAt(0, 0, 0);
       renderer.localClippingEnabled = true;
