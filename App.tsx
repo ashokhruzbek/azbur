@@ -14,7 +14,8 @@ import { Gallery }      from './components/Gallery';
 import { Testimonials } from './components/Testimonials';
 import { Contact }      from './components/Contact';
 import { Footer }       from './components/Footer';
-import { FloatingChat } from './components/FloatingChat';
+import { FloatingChat }    from './components/FloatingChat';
+import { WindowSection }   from './components/WindowSection';
 
 const App: React.FC = () => {
   const [lang, setLang] = useState<Language>(() => {
@@ -54,6 +55,7 @@ const App: React.FC = () => {
       <About t={t} />
       <Partners />
       <Products t={t} />
+      <WindowSection lang={lang} />
       <Process lang={lang} />
       <Services t={t} />
       <Gallery t={t} />

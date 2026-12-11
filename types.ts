@@ -6,6 +6,7 @@ export interface Translations {
     home: string;
     about: string;
     products: string;
+    window3d: string;
     services: string;
     gallery: string;
     contact: string;

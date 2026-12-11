@@ -19,7 +19,7 @@ const languages: { code: Language; label: string; flag: string }[] = [
   { code: 'en', label: 'English', flag: '🇬🇧' },
 ];
 
-const sections = ['about', 'products', 'services', 'gallery', 'contact'] as const;
+const sections = ['about', 'products', 'window3d', 'services', 'gallery', 'contact'] as const;
 
 export const Navbar: React.FC<NavbarProps> = ({ lang, setLanguage, isScrolled, t, scrollToSection }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
